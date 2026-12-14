@@ -4,5 +4,5 @@ outputs:
   validate_result:
     description: 'Validation result'
 runs:
-  using: node20
+  using: node24
   main: 'dist/index.js'
